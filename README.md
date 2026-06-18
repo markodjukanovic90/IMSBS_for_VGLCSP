@@ -135,4 +135,11 @@ Djukanović, M., Balaban, N., Blum, C., Kartelj, A., Džeroski, S., and Zebec, �
 
 *On Solving the Multiple Variable Gapped Longest Common Subsequence Problem.*
 
-Submitted to EUROCAST 2026.
+To appear at the Proceedings of EUROCAST 2026.
+
+
+## Acknowledgments
+  This publication is co-funded by the European Union’s Horizon Europe research and innovation program under the Marie Sklodowska-Curie COFUND Postdoctoral Programme (grant agreement No.~101081355 -- SMASH), and by the Republic of Slovenia and the European Union through the European Regional Development Fund. Views and opinions expressed are those of the authors only and do not necessarily reflect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the REA can be held responsible for them.  
+  The authors gratefully acknowledge the SLING consortium for funding this research by providing computing resources of the HPC Vega at the Institute of Information Science (www.izum.si).
+  
+
