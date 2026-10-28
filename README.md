@@ -4,7 +4,8 @@ This repository contains the source code, benchmark instances, experimental resu
 
 **Marko Djukanović, Nikola Balaban, Christian Blum, Aleksandar Kartelj, Sašo Džeroski, and Žiga Zebec**
 
-The paper has been proposed for publication at the **EUROCAST 2026 Conference**, to be held in **Gran Canaria, Spain**, in February 2026.
+The paper has been ACCEPTED for publication at the **EUROCAST 2026 Conference**, to be held in **Gran Canaria, Spain**, in February 2026
+ (The proceedings will appear in December-January 2027.) 
 
 ---
 
